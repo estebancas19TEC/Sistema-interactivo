@@ -1,0 +1,18 @@
+MoodLight
+
+a. Nombre del sistema
+MoodLight
+
+b. Descripción general
+MoodLight es un sistema interactivo que cambia la iluminación de un espacio según el estado de ánimo del usuario. Detecta el ambiente o interacción y ajusta colores y efectos de luz para mejorar la experiencia del usuario.
+
+c. Usuario objetivo
+Estudiantes universitarios que buscan mejorar su ambiente de estudio o relajación en espacios pequeños.
+
+d. Entradas
+- Sensor de sonido (micrófono) → señal analógica
+- Sensor de proximidad → señal digital
+
+e. Salidas
+- Tira LED RGB → señal digital
+- Bocina pequeña → señal analógica
